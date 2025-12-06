@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Background Circle -->
+  <circle cx="200" cy="200" r="190" fill="#1a1a2e" stroke="#d4af37" stroke-width="4"/>
+  
+  <!-- Decorative Border Pattern (Aipan Style) -->
+  <circle cx="200" cy="200" r="180" fill="none" stroke="#d4af37" stroke-width="2" stroke-dasharray="5,5"/>
+  <circle cx="200" cy="200" r="170" fill="none" stroke="#d4af37" stroke-width="1"/>
+  
+  <!-- Mountains -->
+  <path d="M 80 180 L 120 120 L 160 180" fill="none" stroke="#d4af37" stroke-width="3"/>
+  <path d="M 140 180 L 200 100 L 260 180" fill="none" stroke="#d4af37" stroke-width="4"/>
+  <path d="M 240 180 L 280 120 L 320 180" fill="none" stroke="#d4af37" stroke-width="3"/>
+  
+  <!-- Temple -->
+  <rect x="175" y="190" width="50" height="40" fill="#d4af37" stroke="#1a1a2e" stroke-width="2"/>
+  <polygon points="200,185 175,195 225,195" fill="#d4af37"/>
+  <rect x="195" y="205" width="10" height="25" fill="#1a1a2e"/>
+  <circle cx="200" cy="185" r="3" fill="#1a1a2e"/>
+  
+  <!-- Pine Trees -->
+  <path d="M 100 195 L 105 180 L 110 195" fill="#d4af37"/>
+  <path d="M 120 200 L 125 185 L 130 200" fill="#d4af37"/>
+  <path d="M 270 200 L 275 185 L 280 200" fill="#d4af37"/>
+  <path d="M 290 195 L 295 180 L 300 195" fill="#d4af37"/>
+  
+  <!-- Chili Pepper -->
+  <ellipse cx="260" cy="260" rx="15" ry="35" fill="#ff4757" transform="rotate(30 260 260)"/>
+  <path d="M 255 240 Q 250 235 248 230" stroke="#2ed573" stroke-width="2" fill="none"/>
+  
+  <!-- Decorative Leaves -->
+  <path d="M 140 260 Q 130 255 125 250" stroke="#d4af37" stroke-width="2" fill="none"/>
+  <path d="M 140 270 Q 130 275 125 280" stroke="#d4af37" stroke-width="2" fill="none"/>
+  
+  <!-- Text: CHILLIZ -->
+  <text x="200" y="320" font-family="serif" font-size="48" font-weight="bold" fill="#d4af37" text-anchor="middle">CHILLIZ</text>
+  
+  <!-- Text: RESTAURANT -->
+  <text x="200" y="345" font-family="serif" font-size="16" font-weight="normal" fill="#d4af37" text-anchor="middle" letter-spacing="4">RESTAURANT</text>
+  
+  <!-- Bottom Decorative Line -->
+  <line x1="120" y1="355" x2="280" y2="355" stroke="#d4af37" stroke-width="2"/>
+  <circle cx="200" cy="355" r="3" fill="#d4af37"/>
+</svg>

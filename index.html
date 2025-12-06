@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chilliz Restaurant - Taste That Hits Different</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="logo.svg" alt="Chilliz Restaurant" class="logo-img">
+                    <div class="logo-text">
+                        <h1>Chilliz</h1>
+                        <span class="tagline-mini">Uttarakhand's Finest</span>
+                    </div>
+                </div>
+                <div class="nav-links" id="navLinks">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#menus" class="nav-link">Menus</a>
+                    <a href="#signature" class="nav-link">Signature Dishes</a>
+                    <a href="#gallery" class="nav-link">Gallery</a>
+                    <a href="#party-hall" class="nav-link party-hall-link">Party Hall</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="aipan-pattern aipan-top-left"></div>
+        <div class="aipan-pattern aipan-bottom-right"></div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <img src="logo.svg" alt="Chilliz Restaurant Logo">
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Chilliz</span>
+                    <span class="title-subtitle">Taste of Uttarakhand • Modern Dining Experience</span>
+                </h1>
+                <p class="hero-description">Premium Multi-Cuisine with Garhwali & Kumaoni Soul</p>
+                
+                <div class="branch-buttons">
+                    <a href="#menus" class="branch-btn" data-branch="ara-ghar">
+                        <i class="fas fa-location-dot"></i>
+                        Ara Ghar
+                    </a>
+                    <a href="#menus" class="branch-btn" data-branch="dharampur">
+                        <i class="fas fa-location-dot"></i>
+                        Dharampur
+                    </a>
+                    <a href="#menus" class="branch-btn" data-branch="patel-nagar">
+                        <i class="fas fa-location-dot"></i>
+                        Patel Nagar
+                    </a>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="#menus" class="btn btn-primary">
+                        <i class="fas fa-utensils"></i>
+                        View Menu
+                    </a>
+                    <a href="https://zomato.com" class="btn btn-secondary" target="_blank">
+                        <i class="fas fa-shopping-bag"></i>
+                        Order Online
+                    </a>
+                    <a href="#party-hall" class="btn btn-secondary">
+                        <i class="fas fa-champagne-glasses"></i>
+                        Party Hall Booking
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Story</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="about-content">
+                <p class="about-text">
+                    Born in the valleys of <strong>Dehradun, Uttarakhand</strong>, <strong>Chilliz</strong> brings you an 
+                    unforgettable dining experience where modern culinary excellence meets the rich heritage of 
+                    <strong>Garhwali and Kumaoni culture</strong>. We serve premium Veg, Non-Veg & Chinese cuisine, 
+                    infused with local ingredients and traditional flavors, crafted with a passion that's reflected in every dish.
+                </p>
+                <p class="about-text">
+                    From the peaks of the Himalayas to your plate — <strong>Chilliz</strong> is where tradition meets taste, 
+                    and every meal tells a story of Uttarakhand.
+                </p>
+            </div>
+
+            <div class="branches-grid">
+                <!-- Ara Ghar Branch -->
+                <div class="branch-card">
+                    <div class="branch-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3>Ara Ghar Branch</h3>
+                    <div class="branch-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Ara Ghar, Dehradun</p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:7060481725">7060481725</a></p>
+                        <p><i class="fas fa-clock"></i> 9:00 AM - 11:59 PM</p>
+                    </div>
+                    <a href="#menus" class="btn btn-outline">View Menu</a>
+                </div>
+
+                <!-- Dharampur Branch -->
+                <div class="branch-card">
+                    <div class="branch-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3>Dharampur Branch</h3>
+                    <div class="branch-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Dharampur, Dehradun</p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:8445566466">8445566466</a></p>
+                        <p><i class="fas fa-clock"></i> 9:00 AM - 11:59 PM</p>
+                    </div>
+                    <a href="#menus" class="btn btn-outline">View Menu</a>
+                </div>
+
+                <!-- Patel Nagar Branch -->
+                <div class="branch-card">
+                    <div class="branch-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3>Patel Nagar Branch</h3>
+                    <div class="branch-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Patel Nagar, Dehradun</p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:8791096125">8791096125</a></p>
+                        <p><i class="fas fa-clock"></i> 9:00 AM - 11:59 PM</p>
+                    </div>
+                    <a href="#menus" class="btn btn-outline">View Menu</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menus Section -->
+    <section class="menus" id="menus">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Menus</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Explore our diverse culinary offerings</p>
+            </div>
+
+            <div class="menus-grid">
+                <!-- Ara Ghar Menu -->
+                <div class="menu-card">
+                    <div class="menu-card-header">
+                        <div class="menu-badge">Table Menu</div>
+                        <h3>Ara Ghar Branch</h3>
+                    </div>
+                    <div class="menu-preview">
+                        <i class="fas fa-file-pdf"></i>
+                        <p>Complete Table Menu</p>
+                    </div>
+                    <div class="menu-actions">
+                        <a href="menus/Table-Menu.pdf" class="btn btn-primary" target="_blank">
+                            <i class="fas fa-eye"></i> View PDF
+                        </a>
+                        <a href="menus/Table-Menu.pdf" class="btn btn-outline" download>
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Dharampur Menu -->
+                <div class="menu-card">
+                    <div class="menu-card-header">
+                        <div class="menu-badge">Non-Veg Specials</div>
+                        <h3>Dharampur Branch</h3>
+                    </div>
+                    <div class="menu-preview">
+                        <i class="fas fa-file-pdf"></i>
+                        <p>Non-Veg Menu Collection</p>
+                    </div>
+                    <div class="menu-actions">
+                        <a href="menus/NonVeg-Menu.pdf" class="btn btn-primary" target="_blank">
+                            <i class="fas fa-eye"></i> View PDF
+                        </a>
+                        <a href="menus/NonVeg-Menu.pdf" class="btn btn-outline" download>
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Patel Nagar Menu -->
+                <div class="menu-card">
+                    <div class="menu-card-header">
+                        <div class="menu-badge">2025 Edition</div>
+                        <h3>Patel Nagar Branch</h3>
+                    </div>
+                    <div class="menu-preview">
+                        <i class="fas fa-file-pdf"></i>
+                        <p>Complete 2025 Menu</p>
+                    </div>
+                    <div class="menu-actions">
+                        <a href="menus/Menu-2025.pdf" class="btn btn-primary" target="_blank">
+                            <i class="fas fa-eye"></i> View PDF
+                        </a>
+                        <a href="menus/Menu-2025.pdf" class="btn btn-outline" download>
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Dishes -->
+    <section class="signature" id="signature">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Signature Dishes</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Our most celebrated creations</p>
+            </div>
+
+            <div class="dishes-grid">
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=500" alt="Paneer Tikka">
+                        <div class="dish-overlay">
+                            <span class="dish-type">Veg</span>
+                        </div>
+                    </div>
+                    <div class="dish-info">
+                        <h3>Paneer Tikka</h3>
+                        <p>Grilled perfection with smoky flavors</p>
+                    </div>
+                </div>
+
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500" alt="Butter Chicken">
+                        <div class="dish-overlay">
+                            <span class="dish-type non-veg">Non-Veg</span>
+                        </div>
+                    </div>
+                    <div class="dish-info">
+                        <h3>Butter Chicken</h3>
+                        <p>Creamy, rich, unforgettable</p>
+                    </div>
+                </div>
+
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1626074353765-517a681e40be?w=500" alt="Hakka Noodles">
+                        <div class="dish-overlay">
+                            <span class="dish-type chinese">Chinese</span>
+                        </div>
+                    </div>
+                    <div class="dish-info">
+                        <h3>Hakka Noodles</h3>
+                        <p>Wok-tossed to perfection</p>
+                    </div>
+                </div>
+
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=500" alt="Dal Makhani">
+                        <div class="dish-overlay">
+                            <span class="dish-type">Veg</span>
+                        </div>
+                    </div>
+                    <div class="dish-info">
+                        <h3>Dal Makhani</h3>
+                        <p>Slow-cooked overnight luxury</p>
+                    </div>
+                </div>
+
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=500" alt="Chicken Manchurian">
+                        <div class="dish-overlay">
+                            <span class="dish-type chinese">Chinese</span>
+                        </div>
+                    </div>
+                    <div class="dish-info">
+                        <h3>Chicken Manchurian</h3>
+                        <p>Indo-Chinese magic</p>
+                    </div>
+                </div>
+
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500" alt="Tandoori Chicken">
+                        <div class="dish-overlay">
+                            <span class="dish-type non-veg">Non-Veg</span>
+                        </div>
+                    </div>
+                    <div class="dish-info">
+                        <h3>Tandoori Chicken</h3>
+                        <p>Traditional clay oven mastery</p>
+                    </div>
+                </div>
+
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=500" alt="Veg Fried Rice">
+                        <div class="dish-overlay">
+                            <span class="dish-type chinese">Chinese</span>
+                        </div>
+                    </div>
+                    <div class="dish-info">
+                        <h3>Veg Fried Rice</h3>
+                        <p>Aromatic & flavorful</p>
+                    </div>
+                </div>
+
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500" alt="Mutton Rogan Josh">
+                        <div class="dish-overlay">
+                            <span class="dish-type non-veg">Non-Veg</span>
+                        </div>
+                    </div>
+                    <div class="dish-info">
+                        <h3>Mutton Rogan Josh</h3>
+                        <p>Rich Kashmiri delicacy</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Uttarakhand Culture Section -->
+    <section class="culture">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Uttarakhand Roots × Modern Taste</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="aipan-divider"></div>
+
+            <div class="culture-grid">
+                <div class="culture-card">
+                    <div class="culture-icon">
+                        <i class="fas fa-om"></i>
+                    </div>
+                    <h3>Temple Heritage</h3>
+                    <p>Inspired by the sacred temples of Kumaon and Garhwal, our ambiance brings spiritual warmth to modern dining.</p>
+                </div>
+
+                <div class="culture-card">
+                    <div class="culture-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Hill Soul</h3>
+                    <p>The majestic Himalayas inspire our commitment to purity, quality, and authentic flavors.</p>
+                </div>
+
+                <div class="culture-card">
+                    <div class="culture-icon">
+                        <i class="fas fa-dharmachakra"></i>
+                    </div>
+                    <h3>Aipan Artistry</h3>
+                    <p>Traditional Aipan patterns weave through our design, celebrating Uttarakhand's rich artistic heritage.</p>
+                </div>
+
+                <div class="culture-card">
+                    <div class="culture-icon">
+                        <i class="fas fa-hands-praying"></i>
+                    </div>
+                    <h3>Cultural Fusion</h3>
+                    <p>Where age-old traditions meet contemporary culinary innovation for a truly unique experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experience Chilliz</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Food, Ambience & Cultural Decor</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800" alt="Restaurant Interior">
+                    <div class="gallery-overlay">
+                        <h3>Premium Dining</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=500" alt="Delicious Food">
+                    <div class="gallery-overlay">
+                        <h3>Exquisite Cuisine</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=500" alt="Fine Dining">
+                    <div class="gallery-overlay">
+                        <h3>Cultural Touch</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=500" alt="Party Hall">
+                    <div class="gallery-overlay">
+                        <h3>Party Hall</h3>
+                    </div>
+                </div>
+                <div class="gallery-item large">
+                    <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=800" alt="Food Spread">
+                    <div class="gallery-overlay">
+                        <h3>Culinary Excellence</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Party Hall Booking Section -->
+    <section class="party-hall" id="party-hall">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Book Our Party Hall</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Perfect for 20–120 Guests</p>
+            </div>
+
+            <div class="party-intro">
+                <p>Host your special moments at Chilliz - where celebrations meet exceptional hospitality</p>
+            </div>
+
+            <!-- Occasions -->
+            <div class="occasions">
+                <div class="occasion-tag">Birthday Parties</div>
+                <div class="occasion-tag">Family Gatherings</div>
+                <div class="occasion-tag">Corporate Events</div>
+                <div class="occasion-tag">Kitty Parties</div>
+                <div class="occasion-tag">Anniversary Functions</div>
+            </div>
+
+            <!-- Features -->
+            <div class="hall-features">
+                <div class="feature-card">
+                    <i class="fas fa-snowflake"></i>
+                    <h4>AC Hall</h4>
+                    <p>Comfortable climate-controlled space</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-utensils"></i>
+                    <h4>Full Catering</h4>
+                    <p>Multi-cuisine menu options</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-gifts"></i>
+                    <h4>Custom Decorations</h4>
+                    <p>Themed decor for your event</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-music"></i>
+                    <h4>Music & Lighting</h4>
+                    <p>Professional sound system</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-tag"></i>
+                    <h4>Affordable Packages</h4>
+                    <p>Flexible pricing options</p>
+                </div>
+            </div>
+
+            <!-- Hall Gallery -->
+            <div class="hall-gallery">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519167758481-83f29da8c2b0?w=600" alt="Party Hall">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=600" alt="Event Setup">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1478145787956-f6f12c59624d?w=600" alt="Decorated Hall">
+                </div>
+            </div>
+
+            <!-- Booking Form -->
+            <div class="booking-section">
+                <div class="booking-header">
+                    <h3>Reserve Your Date</h3>
+                    <p>Fill in the details and we'll get back to you shortly</p>
+                </div>
+
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="whatsapp">WhatsApp Number *</label>
+                            <input type="tel" id="whatsapp" name="whatsapp" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="eventDate">Date of Event *</label>
+                            <input type="date" id="eventDate" name="eventDate" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="eventTime">Time *</label>
+                            <input type="time" id="eventTime" name="eventTime" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Number of Guests *</label>
+                            <input type="number" id="guests" name="guests" min="20" max="120" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="occasion">Occasion Type *</label>
+                            <select id="occasion" name="occasion" required>
+                                <option value="">Select Occasion</option>
+                                <option value="birthday">Birthday Party</option>
+                                <option value="family">Family Gathering</option>
+                                <option value="corporate">Corporate Event</option>
+                                <option value="kitty">Kitty Party</option>
+                                <option value="anniversary">Anniversary</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="branch">Preferred Branch *</label>
+                            <select id="branch" name="branch" required>
+                                <option value="">Select Branch</option>
+                                <option value="ara-ghar">Ara Ghar</option>
+                                <option value="dharampur">Dharampur</option>
+                                <option value="patel-nagar">Patel Nagar</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="requirements">Special Requirements</label>
+                        <textarea id="requirements" name="requirements" rows="4" placeholder="Any special requests or requirements..."></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Submit Booking Request
+                        </button>
+                        <a href="https://wa.me/917060481725" class="btn btn-whatsapp" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            Quick WhatsApp Booking
+                        </a>
+                    </div>
+                </form>
+
+                <div class="call-to-book">
+                    <p>Prefer to talk? Call us now!</p>
+                    <div class="phone-numbers">
+                        <a href="tel:7060481725" class="phone-btn">
+                            <i class="fas fa-phone"></i> 7060481725
+                        </a>
+                        <a href="tel:8445566466" class="phone-btn">
+                            <i class="fas fa-phone"></i> 8445566466
+                        </a>
+                        <a href="tel:8791096125" class="phone-btn">
+                            <i class="fas fa-phone"></i> 8791096125
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Visit Us</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Ara Ghar -->
+                <div class="contact-card">
+                    <h3>Ara Ghar Branch</h3>
+                    <div class="contact-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Ara Ghar, Dehradun, Uttarakhand</p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:7060481725">7060481725</a></p>
+                        <p><i class="fas fa-clock"></i> 9:00 AM - 11:59 PM</p>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3465.123!2d79.512!3d29.212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjnCsDEyJzQzLjIiTiA3OcKwMzAnNDMuMiJF!5e0!3m2!1sen!2sin!4v1234567890" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <!-- Dharampur -->
+                <div class="contact-card">
+                    <h3>Dharampur Branch</h3>
+                    <div class="contact-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Dharampur, Dehradun, Uttarakhand</p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:8445566466">8445566466</a></p>
+                        <p><i class="fas fa-clock"></i> 9:00 AM - 11:59 PM</p>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3465.123!2d79.512!3d29.212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjnCsDEyJzQzLjIiTiA3OcKwMzAnNDMuMiJF!5e0!3m2!1sen!2sin!4v1234567890" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <!-- Patel Nagar -->
+                <div class="contact-card">
+                    <h3>Patel Nagar Branch</h3>
+                    <div class="contact-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Patel Nagar, Dehradun, Uttarakhand</p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:8791096125">8791096125</a></p>
+                        <p><i class="fas fa-clock"></i> 9:00 AM - 11:59 PM</p>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3465.123!2d79.512!3d29.212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjnCsDEyJzQzLjIiTiA3OcKwMzAnNDMuMiJF!5e0!3m2!1sen!2sin!4v1234567890" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-pattern"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="logo.svg" alt="Chilliz Restaurant" class="footer-logo">
+                    <h2>Chilliz</h2>
+                    <p>Taste That Hits Different</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/chilliztasteofuttrakhand?igsh=MXN1a2JoM3plY2Fhag==" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://wa.me/917060481725" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menus">Menus</a></li>
+                        <li><a href="#signature">Signature Dishes</a></li>
+                        <li><a href="#party-hall">Party Hall</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Our Branches</h4>
+                    <ul>
+                        <li><strong>Ara Ghar:</strong> <a href="tel:7060481725">7060481725</a></li>
+                        <li><strong>Dharampur:</strong> <a href="tel:8445566466">8445566466</a></li>
+                        <li><strong>Patel Nagar:</strong> <a href="tel:8791096125">8791096125</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-hours">
+                    <h4>Opening Hours</h4>
+                    <p>Open Daily</p>
+                    <p class="hours">9:00 AM - 11:59 PM</p>
+                    <div class="order-online">
+                        <h4 style="margin-top: 1.5rem;">Order Online</h4>
+                        <div class="online-buttons">
+                            <a href="https://zomato.com" target="_blank" class="online-btn zomato">
+                                <i class="fas fa-utensils"></i> Zomato
+                            </a>
+                            <a href="https://swiggy.com" target="_blank" class="online-btn swiggy">
+                                <i class="fas fa-shopping-bag"></i> Swiggy
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Chilliz Restaurant. All rights reserved. | Made with <i class="fas fa-heart"></i> in Uttarakhand</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Party Hall Button (Mobile) -->
+    <a href="#party-hall" class="sticky-party-btn">
+        <i class="fas fa-champagne-glasses"></i>
+        <span>Book Hall</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

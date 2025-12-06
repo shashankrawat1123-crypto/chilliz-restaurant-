@@ -1,0 +1,23 @@
+🎨 LOGO PLACEMENT INSTRUCTIONS
+
+Please save your Chilliz Restaurant logo image as:
+📁 logo.png
+
+Place it in the main folder (c:\Users\ALG\OneDrive\Desktop\shashank\)
+
+The logo you showed me (gold circular design with mountains, temple, and chili pepper) 
+should be saved from your image source and renamed to "logo.png"
+
+The website is now configured to display your logo in:
+✅ Navigation bar (top left, 60x60px)
+✅ Hero section (center, 200x200px with floating animation)
+✅ Footer (120x120px)
+✅ Browser tab favicon
+
+Supported formats:
+- PNG (recommended for transparency)
+- JPG
+- SVG (best for scaling)
+
+Current setup expects: logo.png
+If you use a different format, update index.html references from "logo.png" to your filename.
